@@ -1,0 +1,72 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.menu-container {
+  padding: 40px;
+  background-color: #f8f4f0;
+  min-height: 100vh;
+}
+
+.menu-container h1 {
+  text-align: center;
+  color: #4e342e;
+  margin-bottom: 30px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.menu-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: transform 0.3s;
+}
+
+.menu-card:hover {
+  transform: translateY(-5px);
+}
+
+.menu-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.menu-card h3 {
+  padding: 15px 15px 5px;
+  color: #4e342e;
+}
+
+.menu-card p {
+  padding: 0 15px;
+  color: #666;
+}
+
+.menu-card span {
+  display: block;
+  padding: 15px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #d2691e;
+}
+.con>.btn{
+  background-color: #4e342e;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+.btn a{
+  text-decoration: none;
+  color: #fff;
+}
